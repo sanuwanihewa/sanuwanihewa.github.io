@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sanuwani Dayarathna</title>
-<meta name="claude:search" content="Personal academic homepage of a medical imaging researcher. A dark charcoal gradient header with a round portrait, name, title and profile links sits above a soft grey page of white rounded cards: about, education, work experience, news timeline, research papers with paper links, teaching, service and awards. Modern academic portfolio in the style of a GitHub Pages scholar site.">
+<meta name="claude:search" content="Personal academic homepage of a medical imaging researcher. A dark charcoal gradient header with a round portrait, name, title and profile links sits above a soft grey page of white rounded cards: about, education, work experience, research papers with paper links, teaching, service and awards. Modern academic portfolio in the style of a GitHub Pages scholar site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -40,7 +40,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline;text-u
 .nav nav a:hover{color:#fff;text-decoration:none}.nav nav a:hover::after{transform:scaleX(1)}
 @media(max-width:640px){.nav b{width:100%}.nav .wrap{padding-block:8px}}
 </style>
-<div class="nav"><div class="wrap"><b>Sanuwani Dayarathna</b><nav><a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a></nav></div></div>
+<div class="nav"><div class="wrap"><b>Sanuwani Dayarathna</b><nav><a href="#about">About</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a></nav></div></div>
 
 <style>
 .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#14151c 0%,#1f2130 45%,#2b3050 100%);color:#f2f3f7;padding:clamp(52px,8vw,96px) 0 clamp(80px,10vw,120px)}
@@ -91,6 +91,7 @@ main{position:relative;margin-top:-56px;padding-bottom:64px}
 .ent .d{display:block;font-size:13px;color:var(--mute);white-space:nowrap}
 .ent b{font-weight:600;display:block}
 .ent i{display:block;font-style:normal;color:var(--mute);font-size:15px}
+.ent .x{margin:8px 0 0;font-size:15px;line-height:1.5}
 </style>
 <main class="wrap">
 <div class="grid">
@@ -105,8 +106,8 @@ main{position:relative;margin-top:-56px;padding-bottom:64px}
   <section class="card rv">
     <h2>Education</h2>
     <ul class="ent">
-      <li><span class="d">Dec 2022 – Jun 2026</span><b>PhD, Data Science and AI</b><i>Monash University, Australia</i></li>
-      <li><span class="d">Nov 2015 – Feb 2020</span><b>BSc (Hons) Computer Science and Engineering</b><i>University of Moratuwa, Sri Lanka</i></li>
+      <li><span class="d">Dec 2022 – Jun 2026</span><b>PhD, Data Science and AI</b><i>Monash University, Australia</i><p class="x">Thesis: Deep Learning for MRI Synthesis</p><p class="x">Supervisors: Assoc. Prof. Zhaolin Chen and Prof. Tien-Tsin Wong</p></li>
+      <li><span class="d">Nov 2015 – Feb 2020</span><b>BSc (Hons) Computer Science and Engineering</b><i>University of Moratuwa, Sri Lanka</i><p class="x">First Class Honours, Dean’s List</p><p class="x">Final year project: Decision support for ADHD identification using psychophysiological and neuroimaging data</p></li>
     </ul>
   </section>
 
@@ -121,23 +122,6 @@ main{position:relative;margin-top:-56px;padding-bottom:64px}
     </ul>
   </section>
 
-<style>
-.news{list-style:none;margin:0;padding:0}
-.news li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--rule)}
-.news li:first-child{border-top:0;padding-top:0}
-.news .d{display:inline-block;align-self:start;font-size:13px;font-weight:600;color:var(--acc);background:var(--accs);border-radius:999px;padding:2px 10px;text-align:center;white-space:nowrap}
-@media(max-width:480px){.news li{grid-template-columns:minmax(0,1fr);gap:6px}.news .d{justify-self:start}}
-</style>
-  <section id="news" class="card full rv">
-    <h2>News</h2>
-    <ul class="news">
-      <li><span class="d">Oct 2026</span><span>Our paper on topology-aware co-domain learning for ultra-low-field MRI enhancement is published in IEEE JBHI.</span></li>
-      <li><span class="d">Jul 2026</span><span>Started as a Research Fellow at Monash University.</span></li>
-      <li><span class="d">Jul 2026</span><span>Sparse Subspace Diffusion Model for accelerated MRI reconstruction presented at MIDL 2026.</span></li>
-      <li><span class="d">Sep 2025</span><span>D2Diff presented at MICCAI 2025, where we also co-organised the first ULF-EnC challenge.</span></li>
-      <li><span class="d">2025</span><span>MU-Diff published in npj Artificial Intelligence.</span></li>
-    </ul>
-  </section>
 
 <style>
 .pubs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -167,7 +151,6 @@ main{position:relative;margin-top:-56px;padding-bottom:64px}
     <h2>Teaching &amp; service</h2>
     <ul class="plain">
       <li><b>FIT1059 – AI for Everyone</b><span>Teaching Assistant, Monash University, 2025</span></li>
-      <li><b>Co-organiser, ULF-EnC 2025</b><span>First International Challenge on Ultra-Low-Field MRI Enhancement</span></li>
       <li><b>Peer reviewer</b><span>Journals: Medical Image Analysis, IEEE Transactions on Medical Imaging, IEEE Journal of Biomedical and Health Informatics, IEEE Transactions on Image Processing, IEEE Transactions on Information Forensics and Security, Communications Medicine, Computers in Biology and Medicine</span><span>Conferences: MICCAI</span></li>
     </ul>
   </section>
